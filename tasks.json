@@ -5,10 +5,10 @@
     "description": "Экс-командир ССО «Авангард»",
     "dueDateLabel": "24.12",
     "linkedPrompt": "Напиши поздравительный пост в стиле ССО «Авангард» к событию «Владимир Тихонов» (24.12). Экс-командир ССО «Авангард».",
-    "status": "OPEN",
-    "assigneeNickname": "",
-    "assigneeDeviceId": "",
+    "status": "CLAIMED",
+    "assigneeNickname": "Семак",
+    "assigneeDeviceId": "3670e5da-4513-47e8-94a7-f6a39fed96d9",
     "createdByNickname": "Семак",
-    "updatedAtMillis": 1797254503043
+    "updatedAtMillis": 1797274638862
   }
 ]
