@@ -1,5 +1,14 @@
 [
   {
+    "deviceId": "eaeb1374-4b22-4908-b398-6cc159948ff2",
+    "nickname": "Тостер",
+    "role": "MEMBER",
+    "appVersionName": "1.6",
+    "appVersionCode": 6,
+    "lastSeenMillis": 1797287874164,
+    "isBlocked": false
+  },
+  {
     "deviceId": "3670e5da-4513-47e8-94a7-f6a39fed96d9",
     "nickname": "Семак",
     "role": "MASTER",
