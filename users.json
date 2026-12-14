@@ -1,11 +1,20 @@
 [
   {
+    "deviceId": "3670e5da-4513-47e8-94a7-f6a39fed96d9",
+    "nickname": "Семак",
+    "role": "MASTER",
+    "appVersionName": "1.6",
+    "appVersionCode": 6,
+    "lastSeenMillis": 1797277844430,
+    "isBlocked": false
+  },
+  {
     "deviceId": "97f5a9bb-014d-4219-9281-4aae3e0aa3fe",
     "nickname": "Семак",
     "role": "MEMBER",
     "appVersionName": "1.6",
     "appVersionCode": 6,
-    "lastSeenMillis": 1797278092245,
+    "lastSeenMillis": 1797274572981,
     "isBlocked": false
   },
   {
@@ -15,15 +24,6 @@
     "appVersionName": "1.6",
     "appVersionCode": 6,
     "lastSeenMillis": 1797260292361,
-    "isBlocked": false
-  },
-  {
-    "deviceId": "3670e5da-4513-47e8-94a7-f6a39fed96d9",
-    "nickname": "Семак",
-    "role": "MASTER",
-    "appVersionName": "1.6",
-    "appVersionCode": 6,
-    "lastSeenMillis": 1797277844430,
     "isBlocked": false
   }
 ]
