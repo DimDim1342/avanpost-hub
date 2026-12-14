@@ -15,6 +15,13 @@
     "publishedAtMillis": 1797254046085
   },
   "targetedUpdates": [],
-  "officialTemplates": [],
+  "officialTemplates": [
+    {
+      "id": "pkg_1797100094012",
+      "name": "Без названия219_202612112042",
+      "version": 1,
+      "downloadUrl": "https:\/\/raw.githubusercontent.com\/DimDim1342\/avanpost-hub\/main\/templates\/pkg_1797100094012.avanpost"
+    }
+  ],
   "announcements": []
 }
