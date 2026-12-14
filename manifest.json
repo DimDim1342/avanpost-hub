@@ -1,18 +1,18 @@
 {
   "schemaVersion": 2,
   "versionCode": 6,
-  "versionName": "1.6",
-  "archiveUrl": "https:\/\/github.com\/DimDim1342\/avanpost-hub\/releases\/download\/v1.6\/Avanpost-v1.6.apk",
+  "versionName": "1.6t",
+  "archiveUrl": "https:\/\/github.com\/DimDim1342\/avanpost-hub\/releases\/download\/v1.6t\/Avanpost-v1.6t.apk",
   "bridgeWebhookUrl": "https:\/\/script.google.com\/macros\/s\/AKfycbyLlyetNt6SBH3TOegFwAtrTyrfjCxgmExEVs5_PhgNiQDq-hS9B41BcYI3c3M5lwRt\/exec",
   "tasksUrl": "https:\/\/raw.githubusercontent.com\/DimDim1342\/avanpost-hub\/main\/tasks.json",
   "usersUrl": "https:\/\/raw.githubusercontent.com\/DimDim1342\/avanpost-hub\/main\/users.json",
   "generalUpdate": {
     "versionCode": 6,
-    "versionName": "1.6",
-    "notes": "Обновление АВАНПОСТ v1.6",
-    "apkUrl": "https:\/\/github.com\/DimDim1342\/avanpost-hub\/releases\/download\/v1.6\/Avanpost-v1.6.apk",
+    "versionName": "1.6t",
+    "notes": "Обновление АВАНПОСТ v1.6t",
+    "apkUrl": "https:\/\/github.com\/DimDim1342\/avanpost-hub\/releases\/download\/v1.6t\/Avanpost-v1.6t.apk",
     "targetNicknames": [],
-    "publishedAtMillis": 1797254046085
+    "publishedAtMillis": 1797278128636
   },
   "targetedUpdates": [],
   "officialTemplates": [
