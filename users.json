@@ -1,5 +1,18 @@
 [
   {
+    "profileId": "prof-f2a39e21-7116-4d9b-838f-bfb3873979f2",
+    "role": "MEMBER",
+    "isBlocked": false,
+    "linkedDeviceIds": [
+      "dev-4bb058f6-a9a0-4d28-9716-501985b82eaf"
+    ],
+    "deviceId": "dev-4bb058f6-a9a0-4d28-9716-501985b82eaf",
+    "nickname": "Диман Жильцов",
+    "lastSeenMillis": 1797367072362,
+    "avatarEmoji": "🔥",
+    "vkUrl": "https://vk.ru/fatherdmitri"
+  },
+  {
     "deviceId": "a9fe64a5-6a32-4335-b50b-cb7879b4419d",
     "nickname": "Егерь",
     "role": "MEMBER",
@@ -31,8 +44,8 @@
     "profileId": "prof-a43f776d-baa0-4255-87be-aaf63381bac6",
     "deviceId": "dev-46ee5e4c-8b5a-474e-b4a7-9e02fbf3be5b",
     "linkedDeviceIds": [
-      "dev-e56c8d46-5e54-4620-bc0e-8152c8b181f7",
       "dev-46ee5e4c-8b5a-474e-b4a7-9e02fbf3be5b",
+      "dev-e56c8d46-5e54-4620-bc0e-8152c8b181f7",
       "dev-695ecc18-9479-4c76-a481-105454b3e36a",
       "dev-f8802326-37da-47f9-9a7e-5274c140f11e"
     ],
