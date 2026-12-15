@@ -1,5 +1,19 @@
 [
   {
+    "profileId": "c77a2b25-124b-453b-837d-d6776cbf441d",
+    "deviceId": "dev-eb221298-c058-449e-a33b-a032532c62b1",
+    "linkedDeviceIds": [
+      "dev-eb221298-c058-449e-a33b-a032532c62b1"
+    ],
+    "nickname": "Диман Ж",
+    "role": "MEMBER",
+    "avatarEmoji": "⚡",
+    "avatarPhotoDataUrl": "",
+    "vkUrl": "",
+    "phoneEncrypted": "",
+    "lastSeenMillis": 1797355011547
+  },
+  {
     "profileId": "prof-a43f776d-baa0-4255-87be-aaf63381bac6",
     "deviceId": "dev-f8802326-37da-47f9-9a7e-5274c140f11e",
     "linkedDeviceIds": [
