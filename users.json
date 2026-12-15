@@ -6,7 +6,11 @@
     "appVersionName": "1.6",
     "appVersionCode": 6,
     "lastSeenMillis": 1797357060509,
-    "isBlocked": false
+    "isBlocked": false,
+    "profileId": "a9fe64a5-6a32-4335-b50b-cb7879b4419d",
+    "linkedDeviceIds": [
+      "a9fe64a5-6a32-4335-b50b-cb7879b4419d"
+    ]
   },
   {
     "profileId": "c77a2b25-124b-453b-837d-d6776cbf441d",
@@ -25,9 +29,11 @@
   },
   {
     "profileId": "prof-a43f776d-baa0-4255-87be-aaf63381bac6",
-    "deviceId": "dev-f8802326-37da-47f9-9a7e-5274c140f11e",
+    "deviceId": "dev-e56c8d46-5e54-4620-bc0e-8152c8b181f7",
     "linkedDeviceIds": [
-      "dev-f8802326-37da-47f9-9a7e-5274c140f11e"
+      "dev-695ecc18-9479-4c76-a481-105454b3e36a",
+      "dev-f8802326-37da-47f9-9a7e-5274c140f11e",
+      "dev-e56c8d46-5e54-4620-bc0e-8152c8b181f7"
     ],
     "nickname": "Семак",
     "role": "ADMIN",
@@ -35,7 +41,7 @@
     "avatarPhotoDataUrl": "",
     "vkUrl": "",
     "phoneEncrypted": "",
-    "lastSeenMillis": 1797354068901,
+    "lastSeenMillis": 1797366404234,
     "isBlocked": false
   },
   {
@@ -57,6 +63,7 @@
     "profileId": "prof-ed4d8ddd-c436-4bd3-8628-6ce8f7192ea4",
     "deviceId": "dev-6742c542-71d7-4cc1-8a11-758b082c7a10",
     "linkedDeviceIds": [
+      "dev-02561eff-e14e-4fef-bb8b-d548cca83b59",
       "dev-6742c542-71d7-4cc1-8a11-758b082c7a10"
     ],
     "nickname": "Эмильен",
@@ -66,21 +73,6 @@
     "vkUrl": "",
     "phoneEncrypted": "",
     "lastSeenMillis": 1797355678479,
-    "isBlocked": false
-  },
-  {
-    "profileId": "prof-ed4d8ddd-c436-4bd3-8628-6ce8f7192ea4",
-    "deviceId": "dev-02561eff-e14e-4fef-bb8b-d548cca83b59",
-    "linkedDeviceIds": [
-      "dev-02561eff-e14e-4fef-bb8b-d548cca83b59"
-    ],
-    "nickname": "Эмильен",
-    "role": "MEMBER",
-    "avatarEmoji": "🎧",
-    "avatarPhotoDataUrl": "",
-    "vkUrl": "",
-    "phoneEncrypted": "",
-    "lastSeenMillis": 1797336713203,
     "isBlocked": false
   },
   {
@@ -96,21 +88,6 @@
     "vkUrl": "",
     "phoneEncrypted": "",
     "lastSeenMillis": 1797335631741,
-    "isBlocked": false
-  },
-  {
-    "profileId": "prof-a43f776d-baa0-4255-87be-aaf63381bac6",
-    "deviceId": "dev-695ecc18-9479-4c76-a481-105454b3e36a",
-    "linkedDeviceIds": [
-      "dev-695ecc18-9479-4c76-a481-105454b3e36a"
-    ],
-    "nickname": "Семак",
-    "role": "ADMIN",
-    "avatarEmoji": "🎸",
-    "avatarPhotoDataUrl": "",
-    "vkUrl": "",
-    "phoneEncrypted": "",
-    "lastSeenMillis": 1797353815666,
     "isBlocked": false
   },
   {
@@ -130,24 +107,10 @@
   },
   {
     "profileId": "prof-53040b9b-ce2f-4b43-9ab4-7a96d34d14eb",
-    "deviceId": "dev-f0102269-8dc4-4174-8b04-84aa09ee36e7",
-    "linkedDeviceIds": [
-      "dev-f0102269-8dc4-4174-8b04-84aa09ee36e7"
-    ],
-    "nickname": "Семак",
-    "role": "MEMBER",
-    "avatarEmoji": "🎸",
-    "avatarPhotoDataUrl": "",
-    "vkUrl": "",
-    "phoneEncrypted": "",
-    "lastSeenMillis": 1797333306822,
-    "isBlocked": false
-  },
-  {
-    "profileId": "prof-53040b9b-ce2f-4b43-9ab4-7a96d34d14eb",
     "deviceId": "dev-b8ef292a-cc88-445c-9797-3c7d4d90f0e0",
     "linkedDeviceIds": [
-      "dev-b8ef292a-cc88-445c-9797-3c7d4d90f0e0"
+      "dev-b8ef292a-cc88-445c-9797-3c7d4d90f0e0",
+      "dev-f0102269-8dc4-4174-8b04-84aa09ee36e7"
     ],
     "nickname": "Семак",
     "role": "MEMBER",
@@ -165,7 +128,11 @@
     "appVersionName": "1.6",
     "appVersionCode": 6,
     "lastSeenMillis": 1797287874165,
-    "isBlocked": false
+    "isBlocked": false,
+    "profileId": "eaeb1374-4b22-4908-b398-6cc159948ff2",
+    "linkedDeviceIds": [
+      "eaeb1374-4b22-4908-b398-6cc159948ff2"
+    ]
   },
   {
     "deviceId": "3670e5da-4513-47e8-94a7-f6a39fed96d9",
@@ -174,16 +141,11 @@
     "appVersionName": "1.6",
     "appVersionCode": 6,
     "lastSeenMillis": 1797325673042,
-    "isBlocked": false
-  },
-  {
-    "deviceId": "c77a2b25-124b-453b-837d-d6776cbf441d",
-    "nickname": "Диман Ж",
-    "role": "MEMBER",
-    "appVersionName": "1.6",
-    "appVersionCode": 6,
-    "lastSeenMillis": 1797283700243,
-    "isBlocked": false
+    "isBlocked": false,
+    "profileId": "3670e5da-4513-47e8-94a7-f6a39fed96d9",
+    "linkedDeviceIds": [
+      "3670e5da-4513-47e8-94a7-f6a39fed96d9"
+    ]
   },
   {
     "deviceId": "97f5a9bb-014d-4219-9281-4aae3e0aa3fe",
@@ -192,6 +154,10 @@
     "appVersionName": "1.6",
     "appVersionCode": 6,
     "lastSeenMillis": 1797358134878,
-    "isBlocked": false
+    "isBlocked": false,
+    "profileId": "97f5a9bb-014d-4219-9281-4aae3e0aa3fe",
+    "linkedDeviceIds": [
+      "97f5a9bb-014d-4219-9281-4aae3e0aa3fe"
+    ]
   }
 ]
