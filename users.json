@@ -89,18 +89,5 @@
     "phoneEncrypted": "",
     "lastSeenMillis": 1797335631741,
     "isBlocked": false
-  },
-  {
-    "deviceId": "eaeb1374-4b22-4908-b398-6cc159948ff2",
-    "nickname": "Тостер",
-    "role": "MEMBER",
-    "appVersionName": "1.6",
-    "appVersionCode": 6,
-    "lastSeenMillis": 1797287874165,
-    "isBlocked": false,
-    "profileId": "eaeb1374-4b22-4908-b398-6cc159948ff2",
-    "linkedDeviceIds": [
-      "eaeb1374-4b22-4908-b398-6cc159948ff2"
-    ]
   }
 ]
