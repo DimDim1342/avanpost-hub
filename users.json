@@ -1,5 +1,19 @@
 [
   {
+    "profileId": "prof-04e7a7a3-7978-47c3-a8e3-8bad63820a87",
+    "deviceId": "dev-c70b92f6-5cb0-49e6-acb4-b532b0d1a1c8",
+    "linkedDeviceIds": [
+      "dev-c70b92f6-5cb0-49e6-acb4-b532b0d1a1c8"
+    ],
+    "nickname": "Азамат Рахманкулов",
+    "role": "MEMBER",
+    "avatarEmoji": "🛡️",
+    "avatarPhotoDataUrl": "",
+    "vkUrl": "",
+    "phoneEncrypted": "",
+    "lastSeenMillis": 1797335631768
+  },
+  {
     "profileId": "prof-a43f776d-baa0-4255-87be-aaf63381bac6",
     "deviceId": "dev-695ecc18-9479-4c76-a481-105454b3e36a",
     "linkedDeviceIds": [
