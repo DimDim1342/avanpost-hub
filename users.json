@@ -29,7 +29,7 @@
   },
   {
     "profileId": "prof-a43f776d-baa0-4255-87be-aaf63381bac6",
-    "deviceId": "dev-46ee5e4c-8b5a-474e-b4a7-9e02fbf3be5b",
+    "deviceId": "dev-e56c8d46-5e54-4620-bc0e-8152c8b181f7",
     "linkedDeviceIds": [
       "dev-46ee5e4c-8b5a-474e-b4a7-9e02fbf3be5b",
       "dev-e56c8d46-5e54-4620-bc0e-8152c8b181f7",
@@ -42,7 +42,7 @@
     "avatarPhotoDataUrl": "",
     "vkUrl": "",
     "phoneEncrypted": "",
-    "lastSeenMillis": 1797366801801,
+    "lastSeenMillis": 1797366860889,
     "isBlocked": false
   },
   {
