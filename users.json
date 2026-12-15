@@ -26,21 +26,6 @@
     ]
   },
   {
-    "profileId": "c77a2b25-124b-453b-837d-d6776cbf441d",
-    "deviceId": "dev-eb221298-c058-449e-a33b-a032532c62b1",
-    "linkedDeviceIds": [
-      "dev-eb221298-c058-449e-a33b-a032532c62b1"
-    ],
-    "nickname": "Диман Ж",
-    "role": "TRUSTED",
-    "avatarEmoji": "🐺",
-    "avatarPhotoDataUrl": "",
-    "vkUrl": "https://vk.com/fatherdmitri",
-    "phoneEncrypted": "avp1:tb60nb:2jL0NTWD3wUQtDYK",
-    "lastSeenMillis": 1797363685705,
-    "isBlocked": false
-  },
-  {
     "profileId": "prof-a43f776d-baa0-4255-87be-aaf63381bac6",
     "deviceId": "dev-46ee5e4c-8b5a-474e-b4a7-9e02fbf3be5b",
     "linkedDeviceIds": [
