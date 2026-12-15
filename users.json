@@ -1,5 +1,19 @@
 [
   {
+    "profileId": "prof-33b489ba-3eaa-4a69-bd12-50a6665edec0",
+    "deviceId": "dev-ba40bbc3-9fe5-4ea1-b789-cdd36cd01538",
+    "linkedDeviceIds": [
+      "dev-ba40bbc3-9fe5-4ea1-b789-cdd36cd01538"
+    ],
+    "nickname": "Илья Фомин",
+    "role": "MEMBER",
+    "avatarEmoji": "💚",
+    "avatarPhotoDataUrl": "",
+    "vkUrl": "",
+    "phoneEncrypted": "",
+    "lastSeenMillis": 1797344117941
+  },
+  {
     "profileId": "prof-ed4d8ddd-c436-4bd3-8628-6ce8f7192ea4",
     "deviceId": "dev-6742c542-71d7-4cc1-8a11-758b082c7a10",
     "linkedDeviceIds": [
