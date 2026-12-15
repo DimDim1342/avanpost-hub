@@ -11,7 +11,8 @@
     "avatarPhotoDataUrl": "",
     "vkUrl": "",
     "phoneEncrypted": "",
-    "lastSeenMillis": 1797344117941
+    "lastSeenMillis": 1797344117941,
+    "isBlocked": false
   },
   {
     "profileId": "prof-ed4d8ddd-c436-4bd3-8628-6ce8f7192ea4",
