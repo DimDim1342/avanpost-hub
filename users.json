@@ -1,7 +1,7 @@
 [
   {
     "profileId": "prof-f2a39e21-7116-4d9b-838f-bfb3873979f2",
-    "role": "MEMBER",
+    "role": "TRUSTED",
     "isBlocked": false,
     "linkedDeviceIds": [
       "dev-4bb058f6-a9a0-4d28-9716-501985b82eaf"
