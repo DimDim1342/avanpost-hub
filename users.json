@@ -11,7 +11,8 @@
     "avatarPhotoDataUrl": "",
     "vkUrl": "",
     "phoneEncrypted": "",
-    "lastSeenMillis": 1797331291219
+    "lastSeenMillis": 1797331291206,
+    "isBlocked": false
   },
   {
     "deviceId": "eaeb1374-4b22-4908-b398-6cc159948ff2",
