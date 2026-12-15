@@ -91,21 +91,6 @@
     "isBlocked": false
   },
   {
-    "profileId": "prof-b9c42d6c-8144-4f30-b1b5-6989e12c2387",
-    "deviceId": "dev-abf4c729-20d5-40d4-a124-0f4241200dd3",
-    "linkedDeviceIds": [
-      "dev-abf4c729-20d5-40d4-a124-0f4241200dd3"
-    ],
-    "nickname": "Семакин",
-    "role": "ADMIN",
-    "avatarEmoji": "🐉",
-    "avatarPhotoDataUrl": "",
-    "vkUrl": "https://vk.ru/kirstrayfe",
-    "phoneEncrypted": "avp1:bvn6r4:a2fuqeZ/u1piPM+4",
-    "lastSeenMillis": 1797334157504,
-    "isBlocked": false
-  },
-  {
     "deviceId": "eaeb1374-4b22-4908-b398-6cc159948ff2",
     "nickname": "Тостер",
     "role": "MEMBER",
