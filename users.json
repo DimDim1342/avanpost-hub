@@ -1,5 +1,19 @@
 [
   {
+    "profileId": "prof-53040b9b-ce2f-4b43-9ab4-7a96d34d14eb",
+    "deviceId": "dev-b8ef292a-cc88-445c-9797-3c7d4d90f0e0",
+    "linkedDeviceIds": [
+      "dev-b8ef292a-cc88-445c-9797-3c7d4d90f0e0"
+    ],
+    "nickname": "Семак",
+    "role": "MEMBER",
+    "avatarEmoji": "🎸",
+    "avatarPhotoDataUrl": "",
+    "vkUrl": "",
+    "phoneEncrypted": "",
+    "lastSeenMillis": 1797331291219
+  },
+  {
     "deviceId": "eaeb1374-4b22-4908-b398-6cc159948ff2",
     "nickname": "Тостер",
     "role": "MEMBER",
