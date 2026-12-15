@@ -1,6 +1,20 @@
 [
   {
     "profileId": "prof-ed4d8ddd-c436-4bd3-8628-6ce8f7192ea4",
+    "deviceId": "dev-6742c542-71d7-4cc1-8a11-758b082c7a10",
+    "linkedDeviceIds": [
+      "dev-6742c542-71d7-4cc1-8a11-758b082c7a10"
+    ],
+    "nickname": "Эмильен",
+    "role": "MEMBER",
+    "avatarEmoji": "🎧",
+    "avatarPhotoDataUrl": "",
+    "vkUrl": "",
+    "phoneEncrypted": "",
+    "lastSeenMillis": 1797336949984
+  },
+  {
+    "profileId": "prof-ed4d8ddd-c436-4bd3-8628-6ce8f7192ea4",
     "deviceId": "dev-02561eff-e14e-4fef-bb8b-d548cca83b59",
     "linkedDeviceIds": [
       "dev-02561eff-e14e-4fef-bb8b-d548cca83b59"
