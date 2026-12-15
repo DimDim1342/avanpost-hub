@@ -29,11 +29,12 @@
   },
   {
     "profileId": "prof-a43f776d-baa0-4255-87be-aaf63381bac6",
-    "deviceId": "dev-e56c8d46-5e54-4620-bc0e-8152c8b181f7",
+    "deviceId": "dev-46ee5e4c-8b5a-474e-b4a7-9e02fbf3be5b",
     "linkedDeviceIds": [
       "dev-e56c8d46-5e54-4620-bc0e-8152c8b181f7",
       "dev-695ecc18-9479-4c76-a481-105454b3e36a",
-      "dev-f8802326-37da-47f9-9a7e-5274c140f11e"
+      "dev-f8802326-37da-47f9-9a7e-5274c140f11e",
+      "dev-46ee5e4c-8b5a-474e-b4a7-9e02fbf3be5b"
     ],
     "nickname": "Семак",
     "role": "ADMIN",
@@ -41,7 +42,7 @@
     "avatarPhotoDataUrl": "",
     "vkUrl": "",
     "phoneEncrypted": "",
-    "lastSeenMillis": 1797366555518,
+    "lastSeenMillis": 1797366757555,
     "isBlocked": false
   },
   {
