@@ -31,9 +31,9 @@
     "profileId": "prof-a43f776d-baa0-4255-87be-aaf63381bac6",
     "deviceId": "dev-e56c8d46-5e54-4620-bc0e-8152c8b181f7",
     "linkedDeviceIds": [
+      "dev-e56c8d46-5e54-4620-bc0e-8152c8b181f7",
       "dev-695ecc18-9479-4c76-a481-105454b3e36a",
-      "dev-f8802326-37da-47f9-9a7e-5274c140f11e",
-      "dev-e56c8d46-5e54-4620-bc0e-8152c8b181f7"
+      "dev-f8802326-37da-47f9-9a7e-5274c140f11e"
     ],
     "nickname": "Семак",
     "role": "ADMIN",
@@ -63,8 +63,8 @@
     "profileId": "prof-ed4d8ddd-c436-4bd3-8628-6ce8f7192ea4",
     "deviceId": "dev-6742c542-71d7-4cc1-8a11-758b082c7a10",
     "linkedDeviceIds": [
-      "dev-02561eff-e14e-4fef-bb8b-d548cca83b59",
-      "dev-6742c542-71d7-4cc1-8a11-758b082c7a10"
+      "dev-6742c542-71d7-4cc1-8a11-758b082c7a10",
+      "dev-02561eff-e14e-4fef-bb8b-d548cca83b59"
     ],
     "nickname": "Эмильен",
     "role": "MEMBER",
@@ -145,19 +145,6 @@
     "profileId": "3670e5da-4513-47e8-94a7-f6a39fed96d9",
     "linkedDeviceIds": [
       "3670e5da-4513-47e8-94a7-f6a39fed96d9"
-    ]
-  },
-  {
-    "deviceId": "97f5a9bb-014d-4219-9281-4aae3e0aa3fe",
-    "nickname": "Семак",
-    "role": "MEMBER",
-    "appVersionName": "1.6",
-    "appVersionCode": 6,
-    "lastSeenMillis": 1797358134878,
-    "isBlocked": false,
-    "profileId": "97f5a9bb-014d-4219-9281-4aae3e0aa3fe",
-    "linkedDeviceIds": [
-      "97f5a9bb-014d-4219-9281-4aae3e0aa3fe"
     ]
   }
 ]
