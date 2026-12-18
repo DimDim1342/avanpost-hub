@@ -34,12 +34,12 @@
     "dueDateLabel": "10 минут",
     "origin": "STAFF",
     "linkedPrompt": "Будь другом. Насри кругом",
-    "status": "Взял",
-    "assigneeNickname": "Eger",
-    "assigneeProfileId": "prof-75750d0e-01d1-41ea-bb84-861310076b44",
+    "status": "Свободна",
+    "assigneeNickname": "",
+    "assigneeProfileId": "",
     "createdBy": "Семак",
     "createdAtMs": 1797337211834,
-    "updatedAtMs": 1797608822951
+    "updatedAtMs": 1797608869015
   },
   {
     "id": "task_1797254503043_226",
