@@ -1,5 +1,19 @@
 [
   {
+    "profileId": "prof-53040b9b-ce2f-4b43-9ab4-7a96d34d14eb",
+    "deviceId": "dev-b8ef292a-cc88-445c-9797-3c7d4d90f0e0",
+    "linkedDeviceIds": [
+      "dev-b8ef292a-cc88-445c-9797-3c7d4d90f0e0"
+    ],
+    "nickname": "Семак",
+    "role": "ADMIN",
+    "avatarEmoji": "🎸",
+    "avatarPhotoDataUrl": "",
+    "vkUrl": "",
+    "phoneEncrypted": "",
+    "lastSeenMillis": 1797773303946
+  },
+  {
     "profileId": "prof-75750d0e-01d1-41ea-bb84-861310076b44",
     "deviceId": "dev-b1024b93-996f-4fef-83df-968b554c1dbf",
     "linkedDeviceIds": [
