@@ -1,5 +1,19 @@
 [
   {
+    "profileId": "c77a2b25-124b-453b-837d-d6776cbf441d",
+    "deviceId": "dev-eb221298-c058-449e-a33b-a032532c62b1",
+    "linkedDeviceIds": [
+      "dev-eb221298-c058-449e-a33b-a032532c62b1"
+    ],
+    "nickname": "Диман Ж",
+    "role": "MEMBER",
+    "avatarEmoji": "🐺",
+    "avatarPhotoDataUrl": "",
+    "vkUrl": "https://vk.com/fatherdmitri",
+    "phoneEncrypted": "avp1:tqxnge:NSTsOjYf+CBMTbII",
+    "lastSeenMillis": 1797779103629
+  },
+  {
     "deviceId": "c77a2b25-124b-453b-837d-d6776cbf441d",
     "nickname": "Диман Ж",
     "role": "MEMBER",
