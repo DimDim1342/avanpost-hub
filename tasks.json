@@ -1,5 +1,19 @@
 [
   {
+    "id": "cal_hol_0101_2027",
+    "title": "Пост к дате: Новый год",
+    "description": "Общий праздник",
+    "dueDateLabel": "01.01",
+    "dueTimestampMs": 1798750800000,
+    "origin": "CALENDAR",
+    "calendarEventId": "hol_0101",
+    "linkedPrompt": "Напиши тематический пост к дате 01.01: Новый год (Общий праздник).",
+    "status": "Свободна",
+    "createdBy": "Календарь",
+    "createdAtMs": 1798221746941,
+    "updatedAtMs": 1798221746941
+  },
+  {
     "id": "cal_av_2512_2026",
     "title": "Пост к ДР: Руслан Мехтиев",
     "description": "Экс-мастер ССО «Авангард»",
